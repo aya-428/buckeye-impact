@@ -1,31 +1,112 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Buckeye Impact | Find Your Purpose</title>
+
+    <title>Buckeye Impact | Make a Difference</title>
+
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
 
+    <!-- Navigation Bar -->
     <header>
-        <h1>Buckeye Impact</h1>
-        <nav>
-            <a href="#">Volunteer Opportunities</a>
-            <a href="#">Student Organizations</a>
-            <a href="#">About</a>
+        <nav class="navbar">
+            <h1>Buckeye Impact</h1>
+
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#opportunities">Find Opportunities</a>
+                <a href="#organizations">Student Organizations</a>
+            </div>
         </nav>
     </header>
 
+    <!-- Hero Section -->
     <main>
+
         <section class="hero">
-            <h2>Make an Impact at Ohio State</h2>
-            <p>Discover volunteer opportunities, community service,
-            and organizations that make a difference.</p>
-            <button id="explore-button">Explore Opportunities</button>
+            <h2>Make an Impact<br>at Ohio State</h2>
+
+            <p>
+                Discover volunteer opportunities, community service,
+                and student organizations that make a difference.
+            </p>
         </section>
+
+        <!-- Search Section -->
+        <section class="search-section" id="opportunities">
+
+            <input
+                type="text"
+                id="search-input"
+                placeholder="Search volunteer opportunities or student organizations"
+            >
+
+            <button id="search-button">Search</button>
+        </section>
+
+        <!-- Categories -->
+        <section class="categories">
+
+            <h2>Explore by Cause</h2>
+
+            <div class="category-container">
+
+                <div class="category-card education">
+                    <h3>Education</h3>
+                    <p>Support students and youth development.</p>
+                </div>
+
+                <div class="category-card humanitarian">
+                    <h3>Humanitarian Aid</h3>
+                    <p>Help communities in need.</p>
+                </div>
+
+                <div class="category-card environment">
+                    <h3>Environment</h3>
+                    <p>Protect our planet and future generations.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Student Organizations -->
+        <section class="organizations" id="organizations">
+            <h2>Find Your Ohio State Community</h2>
+
+            <p>
+                Discover Ohio State student organizations
+                dedicated to service and community outreach.
+            </p>
+
+            <button id="organization-button">
+                Explore Organizations
+            </button>
+        </section>
+
+        <!-- About -->
+        <section class="about" id="about">
+            <h2>Why Buckeye Impact?</h2>
+
+            <p>
+                We believe every student has the power to make a difference.
+                Buckeye Impact brings volunteer opportunities and
+                service-focused student organizations together
+                in one place.
+            </p>
+        </section>
+
     </main>
 
+    <footer>
+        <p>Built by an Ohio State student | Buckeye Impact</p>
+    </footer>
+
     <script src="script.js"></script>
+
 </body>
 </html>

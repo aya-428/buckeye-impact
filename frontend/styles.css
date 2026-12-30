@@ -1,33 +1,234 @@
 
-body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    background-color: #f8f8f8;
-    color: #333;
+/* General page styling */
+
+* {
+    box-sizing: border-box;
 }
 
+body {
+    margin: 0;
+    font-family: Verdana, sans-serif;
+    color: #333333;
+    background-color: #f7f7f7;
+}
+
+/* Navigation */
+
 header {
-    background-color: #BB0000;
+    background-color: #ba0c2f;
     color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
     padding: 20px 40px;
 }
 
-nav a {
-    color: white;
-    text-decoration: none;
-    margin-right: 20px;
+.navbar h1 {
+    font-family: Georgia, serif;
+    margin: 0;
+    font-size: 28px;
 }
 
-.hero {
-    text-align: center;
-    padding: 100px 20px;
+.nav-links {
+    display: flex;
+    gap: 30px;
 }
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: normal;
+}
+
+/* Hero */
+
+.hero {
+    background-image: url("images/oval.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 400px;
+    padding: 100px 40px;
+}
+
+.hero h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(32px, 5vw, 64px);
+    line-height: 1.1;
+    margin-left: 50px;
+    color: white;
+}
+
+.hero p {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    max-width: 650px;
+    margin-left: 50px;
+    line-height: 1.6;
+    color: white;
+}
+
+/* Buttons */
 
 button {
     background-color: #BB0000;
     color: white;
     border: none;
-    padding: 15px 25px;
+    padding: 14px 25px;
+    font-size: 16px;
+    border-radius: 6px;
     cursor: pointer;
-    border-radius: 5px;
+}
+
+
+button:hover {
+    opacity: 0.85;
+}
+
+/* Search */
+
+.search-section {
+    display: flex;           
+    position: relative;
+    margin: -60px 5% 0;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.884);
+    border-radius: 10px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.search-section input {
+    flex: 1;
+    min-width: 0;        
+    padding: 15px;
+    font-size: 18px;
+    border: 1px solid #cccccc;
+    border-radius: 6px 0 0 6px;
+}
+
+.search-section button {
+    border-radius: 0 6px 6px 0;
+}
+
+/* Categories */
+
+.categories {
+    padding: 50px 40px;
+    text-align: center;
+}
+
+.categories h2 {
+    margin-top: 20px;
+    font-size: 35px;
+}
+
+.category-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.category-card {
+    background-size: cover;
+    background-position: center;
+    padding: 30px;
+    border-radius: 10px;
+    flex: 1;
+    max-width: 300px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* dark tint over each photo keeps text readable */
+.category-card.environment {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("images/recycle.jpg");
+}
+
+.category-card.education {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("images/tutor_1.jpg");
+}
+
+.category-card.humanitarian {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("images/food_drive.jpg");
+}
+
+.category-card h3 {
+    color: white;
+}
+
+.category-card p{
+    color: white;
+}
+
+/* Organizations */
+
+.organizations {
+    background-color: #eeeeee;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* About */
+
+.about {
+    padding: 60px 20px;
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    line-height: 1.7;
+}
+
+/* Footer */
+
+footer {
+    background-color: #BB0000;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile layout */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    .category-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .category-card {
+        width: 100%;
+    }
+
+    .search-section {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .search-section input,
+    .search-section button {
+        border-radius: 6px;
+    }
+
+    .search-section input {
+        flex: none;
+    }
 }

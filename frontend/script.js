@@ -1,6 +1,21 @@
 
-const exploreButton = document.getElementById("explore-button");
+const searchButton = document.getElementById("search-button");
+const organizationButton = document.getElementById("organization-button");
+const searchInput = document.getElementById("search-input");
 
-exploreButton.addEventListener("click", function() {
-    alert("Let's find a way to make an impact!");
+searchButton.addEventListener("click", function() {
+
+    const searchTerm = searchInput.value.trim();
+
+    if (searchTerm === "") {
+        alert("Please enter something to search for!");
+    } else {
+        alert("Searching for: " + searchTerm);
+    }
+});
+
+organizationButton.addEventListener("click", function() {
+    document.getElementById("organizations").scrollIntoView({
+        behavior: "smooth"
+    });
 });
